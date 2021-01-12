@@ -1,0 +1,1 @@
+Homebase - A visual version of TeachSoft (TeachSoft can be found [here](https://whatwareweb.github.io/products/teachsoft.html)). It is currently in Beta, as we are adding all the modules to it, as well as some settings. Homebase is software aimed on being intuitive, easy, and helpful.
