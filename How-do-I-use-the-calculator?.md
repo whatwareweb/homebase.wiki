@@ -1,0 +1,1 @@
+The calculator can be controlled using number keys. Press `*` for multiplication, `/` for division, `-` for subtraction, `+` for addition. Press `delete` to clear all, `backspace` to go back one. `enter` or `=` to solve.
