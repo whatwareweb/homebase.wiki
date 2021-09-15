@@ -4,7 +4,7 @@ Extract the files, and make sure they all stay together.
 
 If you haven't already, install the latest python version [here](https://www.python.org/downloads/).
 
-Install all the dependencies. `pip install playsound`, `pip install tk`, `pip install appdirs`.
+Install all the dependencies by running this command the in the same directory as the `requirements.txt` file. `pip install -r requirements.txt`.
 
 Open a command prompt/terminal window in the directory with the homebase.py file.
 
