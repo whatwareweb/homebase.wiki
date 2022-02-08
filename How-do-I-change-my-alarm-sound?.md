@@ -2,4 +2,4 @@ You first need to [download and run the dev version.](https://github.com/whatwar
 1. Copy & paste a file path, or
 2. Select a file.
 
-![Diagram](https://kidneybean.cyclonedev.com/upload/Mnw8ljjt)
+![Diagram](https://cdn.upload.systems/uploads/Mnw8ljjt.png)
